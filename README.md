@@ -1,16 +1,21 @@
-## Hi there 👋
+# Sup, I'm LanternDiaz 🙌
 
-<!--
-**LanternDiaz/LanternDiaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Exploring functional programming
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Hello, world. Writing from Espoo, Finland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🔭 Currently building a notes app
+- 🎯 Interested in testing and CSS
+- 💬 Ask me about Python
+
+## Toolbox
+
+- `C++ & Python`
+- `JavaScript & React`
+- `Ruby`
+- `Go & Docker`
+- `C#`
+- `C++`
+- `Python & Flask`
